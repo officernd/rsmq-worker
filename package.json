@@ -24,7 +24,7 @@
   },
   "license": "MIT",
   "dependencies": {
-    "async": "2.1.x",
+    "async": "2.6.x",
     "lodash": "4.x",
     "mpbasic": "0.0.x",
     "rsmq": "officernd/rsmq"
@@ -32,16 +32,16 @@
   "devDependencies": {
     "grunt": "1.x",
     "grunt-contrib-clean": "1.x",
-    "grunt-contrib-coffee": "1.x",
+    "grunt-contrib-coffee": "2.x",
     "grunt-contrib-watch": "1.x",
     "grunt-include-replace": "5.x",
-    "grunt-mocha-cli": "3.x",
+    "grunt-mocha-cli": "7.x",
     "randoms": "0.x",
     "should": "11.x",
-    "coffee-coverage": "1.x",
+    "coffee-coverage": "3.x",
     "coffee-script": "1.12.x",
-    "mocha": "3.2.x",
-    "coveralls": "2.11.x",
+    "mocha": "12.0.x",
+    "coveralls": "3.1.x",
     "istanbul": "0.4.x"
   }
 }
